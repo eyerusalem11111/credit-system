@@ -1,0 +1,9 @@
+# Flutter build
+credit_system_app/build/
+credit_system_app/.dart_tool/
+credit_system_app/.idea/
+credit_system_app/.packages
+
+# PHP cache
+credit-system/vendor/
+bookstore/

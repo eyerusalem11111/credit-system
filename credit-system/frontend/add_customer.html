@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Customer</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body class="dashboard">
+    <form action="../backend/users.php" method="POST">
+        <h2>Add Customer</h2>
+        <label>Name:</label>
+        <input type="text" name="name" required>
+        <label>Phone:</label>
+        <input type="text" name="phone" required>
+        <label>Email:</label>
+        <input type="email" name="email" required>
+        <label>Credit Limit:</label>
+        <input type="number" name="credit_limit" required>
+        <label>Password:</label>
+        <input type="password" name="password" required>
+        <button type="submit">Add Customer</button>
+    </form>
+    <footer>
+        <h4>Powered by Credit System</h4>
+    </footer>
+</body>
+</html>
